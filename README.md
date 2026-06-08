@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Kwadwo Akomeah Boti 👋
 
-<!--
-**kwadwoakomeahboti/kwadwoakomeahboti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Analyst | Business Analyst
 
-Here are some ideas to get you started:
+I help businesses transform data into actionable insights through:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Microsoft Excel
+- Power BI
+- SQL
+- Data Cleaning
+- Dashboard Development
+- Business Analysis
+
+## Skills
+
+### Data Analytics
+- Data Cleaning
+- Data Transformation
+- Exploratory Data Analysis
+- KPI Development
+
+### Tools
+- Microsoft Excel
+- Power BI
+- SQL
+- GitHub
+
+## Featured Projects
+
+### SWOT Analysis — Strategic Business Review
+Business strategy assessment and recommendations.
+
+### Sales Performance Dashboard
+Analysis of sales trends and business performance.
+
+### Customer Segmentation Analysis
+Customer behavior and purchasing pattern analysis.
+
+### Financial Performance Dashboard
+Revenue, cost and profitability insights.
+
+## Contact
+
+LinkedIn: www.linkedin.com/in/kwadwo-akomeahboti
+
+Email: kwadwoakomeahboti@gmail.com
